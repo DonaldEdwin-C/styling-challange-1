@@ -1,0 +1,21 @@
+@import 'tailwindcss';
+
+@layer base {
+  body {
+    @apply font-sans;
+    font-family:
+      'Epilogue',
+      Nata + Sans;
+  }
+}
+
+@font-face {
+  font-family: 'Miller Display Roman';
+  src: url('/public/fonts/Miller_Text_Roman.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+.font-miller {
+  font-family: 'Miller Display Roman', serif;
+}
